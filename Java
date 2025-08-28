@@ -1,0 +1,44 @@
+public class Operadores {
+    public static void main(String[] args) {
+        double x = 10;
+        double y = 9;
+
+
+        double soma = x + y;
+        double subtracao = x - y;
+        double multiplicacao = x * y;
+        double didvisao = x / y;
+
+        System.out.println(soma+ subtracao + multiplicacao + didvisao);
+
+
+    }
+}
+//operadores
+
+//Operadores resto
+public class OperadorResto {
+    public static void main(String[] args) {
+        //declarando variável
+        int idade = 13;
+
+        if(idade % 2 == 0){
+            System.out.println("Par");
+        }else{
+            System.out.println("Impar");
+        }
+
+
+    }  
+}
+
+//ternario
+public class Ternario {
+    public static void main(String[] args) {
+        int idade = 13;
+        String resultado = (idade >= 18) ? "Maior de idade":  "Menor de idade";
+
+        System.out.println(resultado);
+    }
+}
+
